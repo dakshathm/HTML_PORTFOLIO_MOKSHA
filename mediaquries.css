@@ -1,103 +1,276 @@
-@media screen and (max-width: 1400px) {
-    #profile {
-      height: 83vh;
-      margin-bottom: 6rem;
-    }
-    .about-containers {
-      flex-wrap: wrap;
-    }
-    #contact,
-    #projects {
-      height: fit-content;
-    }
+/* Tablets and Small Laptops */
+@media screen and (max-width: 1200px) {
+  section {
+    padding: 5rem 5%;
   }
   
-  @media screen and (max-width: 1200px) {
-    #desktop-nav {
-      display: none;
-    }
-    #hamburger-nav {
-      display: flex;
-    }
-    #experience,
-    .experience-details-container {
-      margin-top: 2rem;
-    }
-    #profile,
-    .section-container {
-      display: block;
-    }
-    .arrow {
-      display: none;
-    }
-    section,
-    .section-container {
-      height: fit-content;
-    }
-    section {
-      margin: 0 5%;
-    }
-    .section__pic-container {
-      width: 275px;
-      height: 275px;
-      margin: 0 auto 2rem;
-    }
-    .about-containers {
-      margin-top: 0;
-    }
+  .section-container {
+    gap: 3rem;
   }
   
-  @media screen and (max-width: 600px) {
-    #contact,
-    footer {
-      height: 40vh;
-    }
-    #profile {
-      height: 83vh;
-      margin-bottom: 0;
-    }
-    article {
-      font-size: 1rem;
-    }
-    footer nav {
-      height: fit-content;
-      margin-bottom: 2rem;
-    }
-    .about-containers,
-    .contact-info-upper-container,
-    .btn-container {
-      flex-wrap: wrap;
-    }
-    .contact-info-container {
-      margin: 0;
-    }
-    .contact-info-container p,
-    .nav-links li a {
-      font-size: 1rem;
-    }
-    .experience-sub-title {
-      font-size: 1.25rem;
-    }
-    .logo {
-      font-size: 1.5rem;
-    }
-    .nav-links {
-      flex-direction: column;
-      gap: 0.5rem;
-      text-align: center;
-    }
-    .section__pic-container {
-      width: auto;
-      height: 46vw;
-      justify-content: center;
-    }
-    .section__text__p2 {
-      font-size: 1.25rem;
-    }
-    .title {
-      font-size: 2rem;
-    }
-    .text-container {
-      text-align: justify;
-    }
+  .section__pic-container {
+    width: 280px;
+    height: 280px;
   }
+  
+  .title {
+    font-size: 2.25rem;
+  }
+  
+  .about-containers {
+    gap: 1.5rem;
+  }
+}
+
+/* Tablets */
+@media screen and (max-width: 1024px) {
+  #desktop-nav {
+    display: none;
+  }
+  
+  #hamburger-nav {
+    display: flex;
+  }
+  
+  .section-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+  
+  #profile {
+    padding-top: 6rem;
+  }
+  
+  .section__pic-container {
+    width: 250px;
+    height: 250px;
+  }
+  
+  .about-details-container {
+    width: 100%;
+  }
+  
+  .article-container {
+    justify-content: center;
+  }
+  
+  .contact-info-upper-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Large Mobile Devices */
+@media screen and (max-width: 768px) {
+  section {
+    padding: 4rem 1rem;
+    min-height: auto;
+  }
+  
+  #profile {
+    padding: 5rem 1rem 2rem;
+  }
+  
+  .title {
+    font-size: 2rem;
+  }
+  
+  .section_text_p2 {
+    font-size: 1.25rem;
+  }
+  
+  .btn-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .btn {
+    width: 200px;
+  }
+  
+  .about-containers {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .details-container {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .article-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  article {
+    width: 100%;
+    max-width: 250px;
+    justify-content: flex-start;
+  }
+  
+  .nav-container {
+    padding: 1rem;
+  }
+  
+  .menu-links {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: var(--background-color);
+    border-radius: 0;
+  }
+  
+  .back-to-top-btn {
+    bottom: 1rem;
+    right: 1rem;
+    width: 45px;
+    height: 45px;
+  }
+}
+
+/* Small Mobile Devices */
+@media screen and (max-width: 480px) {
+  section {
+    padding: 3rem 1rem;
+  }
+  
+  #profile {
+    padding: 4rem 1rem 1rem;
+  }
+  
+  .section__pic-container {
+    width: 200px;
+    height: 200px;
+  }
+  
+  .title {
+    font-size: 1.75rem;
+  }
+  
+  .section_text_p1 {
+    font-size: 0.9rem;
+  }
+  
+  .section_text_p2 {
+    font-size: 1.1rem;
+  }
+  
+  .logo {
+    font-size: 1.25rem;
+  }
+  
+  .nav-links {
+    gap: 1rem;
+  }
+  
+  .details-container {
+    padding: 1rem;
+  }
+  
+  .btn {
+    padding: 0.6rem 1.25rem;
+    font-size: 0.9rem;
+  }
+  
+  .contact-info-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem;
+  }
+  
+  footer {
+    padding: 1.5rem 1rem;
+  }
+  
+  footer .nav-links {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+/* Very Small Devices */
+@media screen and (max-width: 320px) {
+  .section__pic-container {
+    width: 180px;
+    height: 180px;
+  }
+  
+  .title {
+    font-size: 1.5rem;
+  }
+  
+  .btn {
+    width: 180px;
+  }
+  
+  .details-container {
+    min-width: auto;
+  }
+}
+
+/* Height-based adjustments */
+@media screen and (max-height: 600px) {
+  #profile {
+    min-height: 600px;
+    padding-top: 6rem;
+  }
+  
+  .section__pic-container {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+/* Landscape Mobile */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  #profile {
+    min-height: 500px;
+    padding-top: 5rem;
+  }
+  
+  .section-container {
+    flex-direction: row;
+    gap: 2rem;
+  }
+  
+  .section__pic-container {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .section__text {
+    text-align: left;
+  }
+  
+  .btn-container {
+    justify-content: flex-start;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .back-to-top-btn,
+  .theme-toggle,
+  #hamburger-nav {
+    display: none !important;
+  }
+  
+  #desktop-nav {
+    position: static;
+    background: white !important;
+  }
+  
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  
+  .btn {
+    border: 1px solid black !important;
+    background: white !important;
+    color: black !important;
+  }
+}
